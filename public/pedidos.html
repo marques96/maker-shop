@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meus pedidos — Bancada</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/">
+        <svg class="brand-mark" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <rect x="8" y="8" width="16" height="16" rx="2" />
+          <circle cx="16" cy="16" r="2.5" fill="currentColor" stroke="none" />
+          <path d="M12 8V4M20 8V4M12 28v-4M20 28v-4M8 12H4M8 20H4M28 12h-4M28 20h-4" />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Bancada</span>
+          <span class="brand-tag">maker supply</span>
+        </span>
+      </a>
+      <nav class="header-nav">
+        <a class="nav-link" href="/">Catálogo</a>
+        <a class="nav-link" href="/pedidos.html">Meus pedidos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="page-head">
+      <h1>Histórico de pedidos</h1>
+      <p>Todos os pedidos registrados na loja. Clique em um pedido para ver os itens.</p>
+    </div>
+    <div class="orders" id="orders">
+      <div class="loading">carregando pedidos...</div>
+    </div>
+  </main>
+
+  <footer class="footer wrap">
+    Bancada · Maker Supply — projeto de demonstração · Node.js + Express + MySQL
+  </footer>
+
+  <script src="/js/pedidos.js"></script>
+</body>
+</html>
